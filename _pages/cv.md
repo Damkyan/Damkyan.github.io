@@ -99,7 +99,6 @@ Rebeaud, M. E. and F. Zores (2020). "SARS-CoV-2 and the Use of Chloroquine as an
 Rukes, V., M. E. Rebeaud, L. W. Perrin, P. De Los Rios and C. Cao (2024). "Single-molecule evidence of Entropic Pulling by Hsp70 chaperones." Nat Commun 15(1): 8604.
 
 Zores, F. and M. E. Rebeaud (2020). "COVID and the Renin-Angiotensin System: Are Hypertension or Its Treatments Deleterious?" Front Cardiovasc Med 7: 71.
-
 -->
  
 Talks - Conferences
