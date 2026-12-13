@@ -101,13 +101,16 @@ Rukes, V., M. E. Rebeaud, L. W. Perrin, P. De Los Rios and C. Cao (2024). "Singl
 Zores, F. and M. E. Rebeaud (2020). "COVID and the Renin-Angiotensin System: Are Hypertension or Its Treatments Deleterious?" Front Cardiovasc Med 7: 71.
 
 -->
-<!--- 
+ 
 Talks - Conferences
 ======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
+Participation in Seminars, Congresses, and Other:
+
+2018	The first Autumn School on Proteostasis: from molecular mechanisms to organismal consequences, Split, Croatia - November 12th–16th 
+2023	J-domain proteins from molecular mechanisms to diseases International Workshop of Cell Stress Society International (CSSI) March 29th- April 1st, 2023 - Gdansk, Poland
+2025	J-domain proteins from molecular mechanisms to disease, 3rd International Workshop of Cell Stress Society International (CSSI), April 2nd-April 6th, 2025 – Gdansk, Poland
+2026	EMBO Workshop, Molecular Biology of Archaea: Life Through the Prism of Archaea, 06 – 10 July 2026 - Cambridge, United Kingdom
+<!--- 
 Teaching
 ======
   <ul>{% for post in site.teaching %}
